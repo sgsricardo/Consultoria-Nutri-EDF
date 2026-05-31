@@ -1,0 +1,13 @@
+<svg width="220" height="90" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shift consultoria integrada">
+  <title>Shift consultoria integrada</title>
+  <ellipse cx="36" cy="14" rx="12" ry="12" fill="#AFA9EC" opacity="0.3"/>
+  <path d="M20,30 Q13,46 16,66 Q19,78 26,84 L36,84 L46,84 Q53,78 56,66 Q59,46 52,30 Q46,21 36,24 Q26,21 20,30Z" fill="#AFA9EC" opacity="0.18"/>
+  <ellipse cx="36" cy="14" rx="8" ry="8" fill="#7F77DD" opacity="0.55"/>
+  <path d="M24,30 Q18,45 21,63 Q24,74 30,80 L36,80 L42,80 Q48,74 51,63 Q54,45 48,30 Q43,22 36,24 Q29,22 24,30Z" fill="#7F77DD" opacity="0.38"/>
+  <ellipse cx="36" cy="14" rx="5" ry="5" fill="#534AB7"/>
+  <path d="M28,31 Q24,44 26,60 Q28,70 32,76 L36,76 L40,76 Q44,70 46,60 Q48,44 44,31 Q41,24 36,25 Q31,24 28,31Z" fill="#534AB7"/>
+  <text x="68" y="42" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#26215C" letter-spacing="-0.5">shift</text>
+  <text x="69" y="60" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#534AB7" letter-spacing="0.5">consultoria integrada</text>
+  <line x1="69" y1="69.5" x2="212" y2="69.5" stroke="#AFA9EC" stroke-width="0.8"/>
+  <text x="69" y="82" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#7F77DD" letter-spacing="2">exercício · nutrição</text>
+</svg>
