@@ -20,7 +20,7 @@
   position: relative;
 
   &.active {
-    background: linear-gradient(180deg, #3056d3 0%, #179bee 100%);
+    background: linear-gradient(180deg, #534AB7 0%, #7F77DD 100%);
     border: none;
     padding: 55px 30px;
 
@@ -80,7 +80,40 @@
       font-weight: 600;
       font-size: 26px;
       color: var(--primary-color);
-      margin-bottom: 40px;
+      margin-bottom: 12px;
+    }
+
+    .ud-pricing-subprice {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--primary-color);
+      margin-bottom: 12px;
+    }
+
+    .ud-pricing-desc {
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--body-color);
+      margin-bottom: 28px;
+      max-width: 280px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  &.active {
+    .ud-pricing-header {
+      .ud-pricing-subprice,
+      .ud-pricing-desc {
+        color: rgba(255, 255, 255, 0.9);
+      }
+    }
+
+    .ud-pricing-body {
+      .ud-pricing-highlight {
+        color: var(--white);
+        background: rgba(255, 255, 255, 0.15);
+      }
     }
   }
 
@@ -89,8 +122,25 @@
 
     li {
       font-weight: 500;
-      font-size: 15px;
-      margin-bottom: 18px;
+      font-size: 14px;
+      line-height: 22px;
+      margin-bottom: 14px;
+      text-align: left;
+      padding-left: 4px;
+    }
+
+    .ud-pricing-highlight {
+      display: block;
+      margin-top: 8px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: #eeedfe;
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 20px;
+      text-align: center;
+      list-style: none;
     }
   }
 
